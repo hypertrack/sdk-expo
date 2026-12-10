@@ -32,7 +32,7 @@
   "author": "HyperTrack <help@hypertrack.com> (https://hypertrack.com)",
   "devDependencies": {
     "@types/node": "^22.5.4",
-    "expo": "^54.0.13",
+    "expo": "^58.1.2",
     "expo-module-scripts": "^5.0.7"
   },
   "dependencies": {
